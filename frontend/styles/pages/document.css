@@ -1,0 +1,139 @@
+/* ─── Document Detail Page ───────────────────────────────── */
+
+.document-shell {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Main reading area */
+.document-main {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-10) var(--space-12);
+  max-width: 820px;
+}
+
+.document-eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: var(--space-3);
+}
+
+.document-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  font-weight: 400;
+  color: var(--text-primary);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-3);
+}
+
+.document-authors {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-base);
+  font-weight: 300;
+  color: var(--text-muted);
+  margin-bottom: var(--space-6);
+}
+
+.document-meta-row {
+  display: flex;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+/* Entity legend bar */
+.entity-legend {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-6);
+}
+
+/* Paper text body */
+.document-text {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.8;
+  color: var(--text-secondary);
+  max-width: 68ch;
+}
+
+.document-text p {
+  margin-bottom: var(--space-4);
+}
+
+.document-text h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 400;
+  color: var(--text-primary);
+  margin: var(--space-8) 0 var(--space-3);
+  letter-spacing: -0.01em;
+}
+
+/* Inline entity highlight spans */
+.entity {
+  border-radius: 3px;
+  padding: 1px 4px;
+  cursor: pointer;
+  transition: filter var(--duration) var(--ease);
+}
+
+.entity:hover { filter: brightness(0.92); }
+
+.entity-person    { background: #E8F0FD; color: #2563EB; }
+.entity-org       { background: #F3E8FF; color: #7C3AED; }
+.entity-concept   { background: var(--accent-dim); color: var(--accent); }
+.entity-location  { background: #FFF7ED; color: #C2410C; }
+.entity-method    { background: var(--amber-dim); color: var(--amber); }
+
+.entity.selected {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+
+/* ─── Mini Graph ─────────────────────────────────────────── */
+
+.mini-graph-card {
+  margin-top: var(--space-8);
+  padding: var(--space-5);
+}
+
+.mini-graph-title {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
+#mini-graph-svg {
+  width: 100%;
+  height: 280px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+}
+
+/* ─── Right panel (shared with graph explorer) ───────────── */
+
+.document-right-panel {
+  width: 300px;
+  min-width: 300px;
+  border-left: 1px solid var(--border-soft);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}

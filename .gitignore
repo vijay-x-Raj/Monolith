@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# Environment variables
+.env
+*.env
+!.env.example
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# ChromaDB data
+backend/chroma_data/
+backend/chroma_db/
+
+# Uploaded files
+backend/uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Node (if ever used)
+node_modules/
+npm-debug.log*
+
+# Distribution
+*.tar.gz
+*.zip
